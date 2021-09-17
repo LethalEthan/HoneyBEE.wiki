@@ -20,7 +20,8 @@ Example: `0a` `00 01` `48` `01` `FF` `00`
 * 0C - TagLongArray
 ***
 
-JoinGame NBT format - this took me a while to do because there are so mant tags. Tags in brackets are optional. TagByte with (bool) on the end simply means 1 = true and 0 = false
+## JoinGame NBT format
+This took me a while to do because there are so many tags. Tags in brackets are optional. TagByte with (bool) on the end simply means 1 = true and 0 = false
 
 ```
 'root' (no name)
